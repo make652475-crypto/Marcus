@@ -1,0 +1,4 @@
+interface:
+  display_name: "达人审核与飞书提报"
+  short_description: "Audit creators and submit verified records to Feishu"
+  default_prompt: "Use $creator-review-submit to audit this creator and submit an eligible record to Feishu."

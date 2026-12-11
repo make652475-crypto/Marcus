@@ -1,0 +1,6 @@
+interface:
+  display_name: "kol视频下载混剪"
+  short_description: "Atoms 竖屏混剪，独立英文无标点短字幕，审核后导入剪映"
+  default_prompt: "Use $kol-video-remix to promote Atoms with editable English-only short captions without punctuation aligned to speech rhythm on a 9:16 portrait canvas. Import clean video and a separate text track never burned captions. Remove creator channel promotions. Present the rendered reference edit in Codex and obtain approval before creating or importing a JianYing draft."
+policy:
+  allow_implicit_invocation: true

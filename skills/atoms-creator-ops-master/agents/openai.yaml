@@ -1,0 +1,7 @@
+interface:
+  display_name: "Atoms 达人运营总控"
+  short_description: "统一执行达人审核、假量检查、提报、脚本与二审固定规则"
+  default_prompt: "Use $atoms-creator-ops-master to audit this creator with mandatory fake-traffic checks and the fixed Atoms submission rules."
+
+policy:
+  allow_implicit_invocation: true

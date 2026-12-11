@@ -1,0 +1,4 @@
+interface:
+  display_name: "KOL 二审"
+  short_description: "依据达人质量、受众地区CPM和历史转化给出报价上限"
+  default_prompt: "Use $kol-second-review to review this creator and recommend a defensible sponsorship price."

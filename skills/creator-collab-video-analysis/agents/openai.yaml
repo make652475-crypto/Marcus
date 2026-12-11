@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Collab Video Analysis"
+  short_description: "Analyze sponsored creator videos from links and transcripts."
+  default_prompt: "Use $creator-collab-video-analysis to analyze this collaboration video's hook, story structure, proof moments, and business signals."

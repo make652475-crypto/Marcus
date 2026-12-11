@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Creator Analysis"
+  short_description: "Analyze creator channel positioning and content DNA."
+  default_prompt: "Use $youtube-creator-analysis to analyze this creator channel's basic information, positioning, and Content DNA."

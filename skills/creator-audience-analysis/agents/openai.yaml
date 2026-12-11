@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Audience Analysis"
+  short_description: "Analyze creator audience demographics and purchase intent."
+  default_prompt: "Use $creator-audience-analysis to analyze this creator audience by geography, language, age, audience type, and purchase intent."

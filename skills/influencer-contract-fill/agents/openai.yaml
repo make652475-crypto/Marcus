@@ -1,0 +1,4 @@
+interface:
+  display_name: "Influencer Contract Fill"
+  short_description: "Fill only red creator-specific contract fields"
+  default_prompt: "Use $influencer-contract-fill to update this creator agreement from email context while preserving every black template field."

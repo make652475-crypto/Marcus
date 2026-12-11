@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Full Collaboration Report"
+  short_description: "Generate full KOL analysis cards from channel, audience, video, conversion, and Atoms/MGX fit data."
+  default_prompt: "Use $creator-full-collaboration-report to produce a complete creator collaboration analysis card, including Atoms/MGX positioning when relevant."

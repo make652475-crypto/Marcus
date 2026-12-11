@@ -1,0 +1,10 @@
+{
+  "tools": {
+    "ffmpeg": "<ffmpeg executable absolute path>",
+    "ffprobe": "<ffprobe executable absolute path>",
+    "yt-dlp": "<yt-dlp executable absolute path>"
+  },
+  "jianying_root": "<compatible VectCutAPI root>",
+  "jianying_python": "<VectCutAPI Python executable>",
+  "projects_root": "<verified JianYing draft directory>"
+}

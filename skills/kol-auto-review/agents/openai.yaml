@@ -1,0 +1,7 @@
+interface:
+  display_name: "KOL 一审"
+  short_description: "从达人定位、内容、假量到目标用户匹配，完成一审初筛"
+  default_prompt: "Use $kol-auto-review to identify this creator's positioning and Content DNA, compare it with the campaign target-user profile, and recommend whether to proceed. Include Atoms/MGX fit when relevant."
+
+policy:
+  allow_implicit_invocation: true

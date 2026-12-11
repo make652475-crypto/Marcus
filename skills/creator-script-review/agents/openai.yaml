@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Script Review"
+  short_description: "Review creator scripts for Atoms conversion fit"
+  default_prompt: "Use $creator-script-review to review this creator script before filming."

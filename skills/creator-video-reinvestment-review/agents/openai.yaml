@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Video Reinvestment Review"
+  short_description: "Score creator videos and decide whether to reinvest"
+  default_prompt: "Use $creator-video-reinvestment-review to score this creator video and decide whether it deserves reinvestment."
